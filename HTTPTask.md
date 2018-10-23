@@ -87,7 +87,7 @@ HTTP的请求头信息
 
 ###### 参数
 
-- fileParams 上传文件参数集合，为`Table`类型，`key`为上传文件的参数名称，`value`为上传文件对象`HTTPFile`。
+- fileParams 上传文件参数集合，为`Table`类型，`key`为上传文件的参数名称，`value`为上传文件对象[`HTTPFile`](https://github.com/vimfung/LuaScriptCore-Modules/wiki/HTTPFile)。
 - parameters 请求参数，除了上传文件参数外可能服务端接口需要额外的一些参数可以通过该参数传递。为`Table`类型，`key`和`value`的类型均为`String`。
 - result 请求后返回的回调事件，该方法声明为:`function reusltHandler(statusCode, responseData);`，`statusCode`为HTTP的回复状态码，`responseData`为返回后所接受到的数据。
 - fault 请求失败后返回的回调事件，该方法声明为:`function faultHandler(errMsg);`，`errMsg`为错误描述信息。
