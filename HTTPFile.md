@@ -6,6 +6,10 @@
 
 `HTTPFile` > `Object`
 
+###### 支持平台
+
+`iOS` `Android`
+
 ## Properties
 
 ### path
