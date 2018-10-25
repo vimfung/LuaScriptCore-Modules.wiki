@@ -6,6 +6,10 @@
 
 `HTTP` > `Object`
 
+###### 支持平台
+
+`iOS` `Android`
+
 ## Class Methods
 
 ### get
