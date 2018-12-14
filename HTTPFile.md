@@ -8,7 +8,7 @@
 
 ###### 支持平台
 
-`iOS` `Android`
+`iOS` `Android` `Unity3D`
 
 ## Properties
 
