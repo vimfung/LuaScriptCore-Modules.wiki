@@ -1,3 +1,10 @@
+- [简介](#Summary)
+- [类方法](#Class-methods)
+  - [get](#get)
+  - [post](#post)
+  - [upload](#upload)
+  - [download](#download)
+
 ## Summary
 
 该类型提供与HTTP协议相关的功能，如果需要更强灵活性地操控HTTP，可以使用[`HTTPTask`](https://github.com/vimfung/LuaScriptCore-Modules/wiki/HTTPTask)。
