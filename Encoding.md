@@ -1,3 +1,8 @@
+- [简介](#Summary)
+- [类方法](#Class-methods)
+  - [urlEncode](#urlencode)
+  - [urlDecode](#urldecode)
+
 ## Summary
 
 该类型提供了与编码相关的功能接口
