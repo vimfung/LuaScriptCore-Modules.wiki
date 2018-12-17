@@ -1,3 +1,14 @@
+- [简介](#Summary)
+- [属性](#Properties)
+  - [url](#url)
+  - [headers](#headers)
+  - [timeout](#timeout)
+- [实例方法](#Instance-methods)
+  - [get](#get)
+  - [post](#post)
+  - [upload](#upload)
+  - [download](#download)
+
 ## Summary
 
 该类型为HTTP协议客户端工具类，用于控制HTTP的请求发送和回复接受处理。每一次的请求都应该由一个`HTTPTask`对象实例来负责执行，因此，在需要发起HTTP请求的地方需要先实例化一个`HTTPTask`对象实例。
