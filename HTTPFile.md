@@ -1,3 +1,9 @@
+- [简介](#Summary)
+- [属性](#Properties)
+  - [path](#path)
+  - [mimeType](#mimetype)
+  - [transferEncoding](#transferencoding)
+
 ## Summary
 
 在进行HTTP文件上传时，需要用到该类型来描述本地文件并传递给`HTTPTask`。
