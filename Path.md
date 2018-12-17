@@ -1,3 +1,12 @@
+- [简介](#Summary)
+- [类方法](#Class-methods)
+  - [app](#app)
+  - [home](#home)
+  - [docs](#docs)
+  - [caches](#caches)
+  - [tmp](#tmp)
+  - [exists](#exists)
+
 ## Summary
 
 该类型提供了一系列用于获取各种路径以及路径判断的功能
