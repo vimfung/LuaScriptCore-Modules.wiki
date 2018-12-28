@@ -2,6 +2,10 @@
 - [类方法](#Class-methods)
   - [urlEncode](#urlencode)
   - [urlDecode](#urldecode)
+  - [base64Encode](#base64encode)
+  - [base64Decode](#base64decode)
+  - [jsonEncode](#jsonencode)
+  - [jsonDecode](#jsondecode)
 
 ## Summary
 
@@ -51,6 +55,77 @@
 
 解码后的文本
 
+***
+
+### base64Encode
+
+对数据进行Base64编码
+
+###### 声明
+
+`function Encoding:base64Encode(data);`
+
+###### 参数
+
+- data 需要Base64编码的数据，可以是字符串也可以是二进制数据
+
+###### 返回值
+
+编码后的文本
+
+***
+
+### base64Decode
+
+对数据进行Base64解码
+
+###### 声明
+
+`function Encoding:base64Decode(text);`
+
+###### 参数
+
+- text 需要解码的Base64编码文本
+
+###### 返回值
+
+编码后的数据
+
+***
+
+### jsonEncode
+
+将对象进行JSON编码
+
+###### 声明
+
+`function Encoding:jsonEncode(object);`
+
+###### 参数
+
+- object 需要JSON编码的对象
+
+###### 返回值
+
+JSON字符串
+
+***
+
+### jsonDecode
+
+将JSON字符串解码为对象
+
+###### 声明
+
+`function Encoding:jsonDecode(jsonString);`
+
+###### 参数
+
+- jsonString 需要解码的JSON字符串
+
+###### 返回值
+
+解码后的对象
 
 
 
