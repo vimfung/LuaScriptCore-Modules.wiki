@@ -1,5 +1,6 @@
 - [简介](#Summary)
 - [构造器](#Constructors)
+  - [Thread(handler)](#Threadhandler)
 - [实例方法](#Instance-methods)
   - [run](#run)
   
