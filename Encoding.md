@@ -6,6 +6,8 @@
   - [base64Decode](#base64decode)
   - [jsonEncode](#jsonencode)
   - [jsonDecode](#jsondecode)
+  - [hexEncode](#hexEncode)
+  - [hexDecode](#hexDecode)
 
 ## Summary
 
@@ -127,6 +129,39 @@ JSON字符串
 
 解码后的对象
 
+***
 
+### hexEncode
 
+将数据以十六进制方式编码
+
+###### 声明
+
+`function Encoding:hexEncode(data);`
+
+###### 参数
+
+- data 需要编码的数据
+
+###### 返回值
+
+编码后的字符串，如：0f1276ac78e3
+
+***
+
+### hexDecode
+
+将十六进制字符串解码成数据
+
+###### 声明
+
+`function Encoding:hexDecode(text);`
+
+###### 参数
+
+- text 十六进制编码的字符串
+
+###### 返回值
+
+解码后数据
 
